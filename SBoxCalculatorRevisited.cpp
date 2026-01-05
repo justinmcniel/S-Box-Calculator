@@ -18,7 +18,7 @@ typedef uint64_t data_t;
 
 int main()
 {
-    for (size_t size = 5; size <= 32; size++)
+    for (size_t size = 2; size <= 32; size++)
     { // a 32 bit s-box is 16GB in size... I don't think we want to worry about larger with current computer hardware
         std::cout << "Calculating for a bitsize of " << size << "." << std::endl;
         if (!FindSBox(size))
@@ -206,3 +206,4 @@ bool SatisfiesCriterion(std::vector<data_t>* sbox, size_t bitsize)
 
     return true;
 }
+
